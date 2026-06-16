@@ -1,0 +1,30 @@
+{
+  "adb_path": "",
+  "connection": {
+    "mode": "auto",
+    "wifi": {
+      "enabled": false,
+      "host": "192.168.1.100",
+      "port": 5555,
+      "fallback_hosts": ["100.x.x.x"]
+    }
+  },
+  "poll_interval_seconds": 5,
+  "notifications": {
+    "toast": true,
+    "clipboard": true,
+    "console": true
+  },
+  "filters": {
+    "ignored_packages": [
+      "com.android.systemui",
+      "com.android.settings"
+    ],
+    "min_code_length": 4,
+    "max_code_length": 8,
+    "skip_order_tracking": true
+  },
+  "advanced": {
+    "adb_timeout": 20
+  }
+}

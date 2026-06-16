@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+config.json
+*.zip
+.DS_Store
+Thumbs.db
