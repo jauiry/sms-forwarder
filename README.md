@@ -2,6 +2,10 @@
 
 > 手机验证码自动转发到电脑 — 无需安装手机 App · No phone app required.
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-green.svg)](https://www.python.org/)
+[![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](https://github.com/jauiry/sms-forwarder)
+
 [English](#english) | [中文](#中文)
 
 ---
